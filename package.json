@@ -1,0 +1,41 @@
+{
+  "name": "monkeytype-cli",
+  "version": "1.0.0",
+  "description": "Monkeytype clone in CLI using TypeScript",
+  "main": "dist/index.js",
+  "bin": {
+    "monkey": "./dist/index.js"
+  },
+  "scripts": {
+    "dev": "ts-node src/index.ts",
+    "build": "tsc",
+    "start": "node dist/index.js"
+  },
+  "keywords": [
+    "monkeytype",
+    "typing",
+    "cli",
+    "typescript"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@prisma/adapter-pg": "^7.4.2",
+    "@prisma/client": "^7.4.2",
+    "bcrypt": "^6.0.0",
+    "blessed": "^0.1.81",
+    "chalk": "^5.6.2",
+    "dotenv": "^17.3.1",
+    "pg": "^8.19.0",
+    "prisma": "^7.4.2",
+    "prompts": "^2.4.2"
+  },
+  "devDependencies": {
+    "@types/bcrypt": "^6.0.0",
+    "@types/blessed": "^0.1.27",
+    "@types/node": "^25.3.3",
+    "@types/prompts": "^2.4.9",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  }
+}
